@@ -1,0 +1,8 @@
+*.a
+*.elf
+*.txt
+*.o
+*.ext2
+*/Image
+*/compilation_log.txt
+*/qemu-system-riscv32-sykt

@@ -1,0 +1,8 @@
+config BR2_PACKAGE_KERNEL_MODULE
+	bool "kernel_module"
+	help
+		Minimal kernel module for SYKOM project stage I.
+
+		http://example.com/
+
+ 
